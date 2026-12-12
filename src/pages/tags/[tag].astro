@@ -5,4 +5,4 @@ import {posts,tags,tagSlug} from '../../lib/posts';
 export function getStaticPaths(){return tags.map(tag=>({params:{tag:tagSlug(tag)},props:{tag}}))}
 const {tag}=Astro.props;
 ---
-<Base title={`${tag} · Yangyang`}><section class="section-wrap listing"><a class="eyebrow" href="/tags/">主题索引 /</a><h1>{tag}</h1><PostList posts={posts.filter(p=>p.tags.includes(tag))}/></section></Base>
+<Base title={`${tag} · 思考与构建`}><section class="section-wrap listing"><a class="eyebrow" href="/tags/">主题索引 /</a><h1>{tag}</h1><PostList posts={posts.filter(p=>p.tags.includes(tag))}/></section></Base>
